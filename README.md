@@ -101,7 +101,7 @@ The Streamlit dashboard reads the generated output files. Run the pipeline once 
 Python · pandas · NumPy · data cleaning · EDA · hypothesis testing · scikit-learn · classification · imbalanced data evaluation · model interpretation · Matplotlib · Streamlit · business storytelling
 ## Key results & business takeaways
 - **Class imbalance:** Subscription rate (`y = yes`) is relatively low compared to `no`, making PR-AUC, recall, and precision essential alongside ROC-AUC.
-- **Model comparison:** Compare Logistic Regression vs. Random Forest using PR-AUC, ROC-AUC, and F1-score (replace placeholders below after running `src/pipeline.py`):
-  - Best model on PR-AUC: `<Model Name>` (`<PR-AUC score>`, ROC-AUC `<ROC-AUC score>`)
+- **Model comparison:** Compare Logistic Regression vs. Random Forest using PR-AUC, ROC-AUC, and F1-score 
+  - Best model on PR-AUC: **Random Forest** (`0.4906`, ROC-AUC `0.8043`)
 - **Actionable targeting:** Ranking customers by predicted probability allows outbound teams to focus calling capacity on higher-likelihood segments first rather than calling all records uniformly.
 
