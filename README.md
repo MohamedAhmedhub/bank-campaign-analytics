@@ -31,7 +31,7 @@ The UCI documentation warns that `duration` (call duration) is not known before 
 
 ## Repository structure
 ```text
-bank-campaign-analytics-portfolio/
+bank-campaign-analytics/
 ├── app.py
 ├── README.md
 ├── requirements.txt
