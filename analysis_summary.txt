@@ -1,0 +1,11 @@
+Rows analyzed: 41,188
+Columns: 21
+Subscription rate: 11.27%
+Best model by PR-AUC: Random Forest
+
+Model comparison:
+              model  accuracy  precision   recall       f1  roc_auc  pr_auc_average_precision
+      Random Forest  0.881282   0.477876 0.581897 0.524781 0.804335                  0.490553
+Logistic Regression  0.835033   0.367872 0.646552 0.468933 0.800942                  0.459982
+
+Note: duration was excluded from the primary model to avoid post-call information leakage.
